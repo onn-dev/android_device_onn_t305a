@@ -148,5 +148,8 @@ TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 # SEPolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 
+# Verified Boot
+BOARD_AVB_ENABLE := true
+
 # Inherit the proprietary files
 include vendor/onn/t305a/BoardConfigVendor.mk
