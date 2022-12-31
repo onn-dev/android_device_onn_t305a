@@ -16,7 +16,8 @@ AB_OTA_PARTITIONS += \
     product \
     system \
     system_ext \
-    vendor
+    vendor \
+    vendor_boot
 
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
@@ -40,6 +41,9 @@ PRODUCT_PACKAGES += \
 # Init
 PRODUCT_PACKAGES += \
     fstab.emmc
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init/fstab.emmc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.emmc
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
