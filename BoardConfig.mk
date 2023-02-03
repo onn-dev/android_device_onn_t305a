@@ -145,5 +145,8 @@ RECOVERY_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD)
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.emmc
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 
+# SEPolicy
+include device/qcom/sepolicy_vndr/SEPolicy.mk
+
 # Inherit the proprietary files
 include vendor/onn/t305a/BoardConfigVendor.mk
