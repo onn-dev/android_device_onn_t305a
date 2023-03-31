@@ -21,3 +21,9 @@ PRODUCT_MODEL := 36018340
 PRODUCT_MANUFACTURER := onn
 
 PRODUCT_GMS_CLIENTID_BASE := android-wtn
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildDesc="qssi-user 16 BQ2A.250615.001-BP2A.250605.031.A3 639 release-keys" \
+    BuildFingerprint=onn/onn8Core/onn8Core:16/BQ2A.250615.001-BP2A.250605.031.A3/1784611930:user/release-keys \
+    DeviceName=onn8Core \
+    DeviceProduct=onn8Core
