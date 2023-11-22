@@ -41,6 +41,8 @@ TARGET_KERNEL_SOURCE := kernel/onn/sm6225
 TARGET_KERNEL_VERSION := 5.15
 
 # Partitions
+-include vendor/lineage/config/BoardConfigReservedSize.mk
+
 BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
 BOARD_USES_METADATA_PARTITION := true
 
