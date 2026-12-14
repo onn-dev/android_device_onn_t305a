@@ -17,9 +17,11 @@ AB_OTA_PARTITIONS += \
     init_boot \
     product \
     system \
+    system_dlkm \
     system_ext \
     vendor \
-    vendor_boot
+    vendor_boot \
+    vendor_dlkm
 
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
