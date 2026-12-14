@@ -45,6 +45,10 @@ PRODUCT_PACKAGES += \
     update_engine_sideload \
     update_verifier
 
+# Boot animation
+TARGET_SCREEN_HEIGHT := 1524
+TARGET_SCREEN_WIDTH := 1000
+
 # Boot control
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti \
