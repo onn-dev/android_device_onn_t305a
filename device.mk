@@ -48,6 +48,10 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti \
     android.hardware.boot-service.qti.recovery
 
+# Fastboot
+PRODUCT_PACKAGES += \
+    android.hardware.fastboot-service.example_recovery
+
 # Init
 PRODUCT_PACKAGES += \
     fstab.emmc \
