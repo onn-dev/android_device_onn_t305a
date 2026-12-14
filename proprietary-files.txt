@@ -56,6 +56,27 @@ vendor/firmware/a610_zap.b02
 vendor/firmware/a610_zap.mdt
 vendor/firmware/a630_sqe.fw
 
+# QSEECOM
+vendor/bin/qseecomd
+vendor/etc/init/qseecomd.rc
+vendor/lib64/libdiag.so
+vendor/lib64/libdrmfs.so
+vendor/lib64/libdrmtime.so
+vendor/lib64/libGPreqcancel.so
+vendor/lib64/libGPreqcancel_svc.so
+vendor/lib64/libgpt.so
+vendor/lib64/libops.so
+vendor/lib64/libqisl.so
+vendor/lib64/libQSEEComAPI.so
+vendor/lib64/librpmb.so
+vendor/lib64/libsecureui.so
+vendor/lib64/libsecureui_svcsock.so
+vendor/lib64/libspl.so
+vendor/lib64/libssd.so
+vendor/lib64/libStDrvInt.so
+vendor/lib64/libtime_genoff.so
+vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
+
 # Touch firmware
 vendor/firmware/focaltech_ts_fw.bin
 vendor/firmware/focaltech_ts_fw.bin:recovery/root/lib/firmware/focaltech_ts_fw.bin
