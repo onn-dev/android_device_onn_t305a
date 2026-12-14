@@ -9,9 +9,14 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 
+namespace_imports = [
+    'hardware/qcom-caf/sm8250-5.15',
+]
+
 module = ExtractUtilsModule(
     't305a',
     'onn',
+    namespace_imports=namespace_imports,
 )
 
 if __name__ == '__main__':
