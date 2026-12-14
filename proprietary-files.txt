@@ -56,6 +56,15 @@ vendor/firmware/a610_zap.b02
 vendor/firmware/a610_zap.mdt
 vendor/firmware/a630_sqe.fw
 
+# KeyMint
+vendor/bin/hw/android.hardware.security.keymint-service-qti
+vendor/etc/init/android.hardware.security.keymint-service-qti.rc
+vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
+vendor/lib64/libkeymasterdeviceutils.so
+vendor/lib64/libkeymasterutils.so
+vendor/lib64/libqcbor.so
+vendor/lib64/libqtikeymint.so
+
 # QSEECOM
 vendor/bin/qseecomd
 vendor/etc/init/qseecomd.rc
