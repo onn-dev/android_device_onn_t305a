@@ -37,6 +37,10 @@ PRODUCT_PACKAGES += \
     update_engine_sideload \
     update_verifier
 
+# Init
+PRODUCT_PACKAGES += \
+    fstab.emmc
+
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
