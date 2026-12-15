@@ -76,6 +76,14 @@ PRODUCT_COPY_FILES += \
 # Init
 PRODUCT_PACKAGES += \
     fstab.emmc \
+    init.class_main.sh \
+    init.crda.sh \
+    init.qcom.class_core.sh \
+    init.qcom.early_boot.sh \
+    init.qcom.post_boot.sh \
+    init.qcom.rc \
+    init.qcom.sdio.sh \
+    init.qcom.sh \
     init.recovery.qcom.rc \
     ueventd.qcom.rc
 
