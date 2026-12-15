@@ -127,6 +127,12 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Power
+PRODUCT_PACKAGES += \
+    android.hardware.power-service-qti
+
+$(call soong_config_set,qtipower,tap_to_wake_node,/sys/bus/spi/devices/spi0.0/fts_gesture_mode)
+
 # Shipping API level
 BOARD_API_LEVEL_PROP_OVERRIDE := 33
 BOARD_SHIPPING_API_LEVEL := 33
