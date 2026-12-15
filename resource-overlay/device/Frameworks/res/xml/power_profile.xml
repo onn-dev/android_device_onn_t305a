@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<device name="Android">
+    <item name="ambient.on.display0">250</item>
+    <item name="screen.on.display0">350</item>
+    <item name="screen.full.display0">500</item>
+    <item name="bluetooth.active">30</item>
+    <item name="bluetooth.on">10</item>
+    <item name="wifi.on">10</item>
+    <item name="wifi.active">200</item>
+    <item name="wifi.scan">50</item>
+    <item name="audio">30</item>
+    <item name="video">80</item>
+    <item name="camera.flashlight">200</item>
+    <item name="camera.avg">600</item>
+    <item name="gps.on">50</item>
+    <item name="radio.active">250</item>
+    <item name="radio.scanning">20</item>
+    <array name="radio.on">
+        <value>0.2</value>
+        <value>0.1</value>
+    </array>
+    <array name="cpu.active">
+        <value>150</value>
+    </array>
+    <array name="cpu.clusters.cores">
+        <value>4</value>
+        <value>4</value>
+    </array>
+    <array name="cpu.core_speeds.cluster0">
+        <value>300000</value>
+        <value>691200</value>
+        <value>940800</value>
+        <value>1190400</value>
+        <value>1516800</value>
+        <value>1804800</value>
+        <value>1900800</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>300000</value>
+        <value>806400</value>
+        <value>1056000</value>
+        <value>1344000</value>
+        <value>1766400</value>
+        <value>2208000</value>
+        <value>2400000</value>
+        <value>2592000</value>
+        <value>2803200</value>
+    </array>
+    <array name="cpu.core_power.cluster0">
+        <value>32</value>
+        <value>63</value>
+        <value>109</value>
+        <value>125</value>
+        <value>178</value>
+        <value>182</value>
+        <value>213</value>
+    </array>
+    <array name="cpu.core_power.cluster1">
+        <value>33</value>
+        <value>86</value>
+        <value>103</value>
+        <value>142</value>
+        <value>188</value>
+        <value>225</value>
+        <value>244</value>
+        <value>267</value>
+        <value>292</value>
+    </array>
+    <item name="cpu.idle">10</item>
+    <item name="cpu.suspend">10</item>
+    <item name="cpu.cluster_power.cluster0">2.11</item>
+    <item name="cpu.cluster_power.cluster1">2.22</item>
+    <array name="memory.bandwidths">
+        <value>50</value>
+    </array>
+    <item name="battery.capacity">5000</item>
+    <item name="wifi.controller.idle">10</item>
+    <item name="wifi.controller.rx">150</item>
+    <item name="wifi.controller.tx">200</item>
+    <array name="wifi.controller.tx_levels" />
+    <item name="wifi.controller.voltage">0</item>
+    <array name="wifi.batchedscan">
+        <value>.2</value>
+        <value>5</value>
+        <value>50</value>
+        <value>100</value>
+        <value>500</value>
+    </array>
+    <modem>
+        <sleep>10</sleep>
+        <idle>10</idle>
+        <active rat="DEFAULT">
+            <receive>300</receive>
+            <transmit level="0">300</transmit>
+            <transmit level="1">400</transmit>
+            <transmit level="2">250</transmit>
+            <transmit level="3">300</transmit>
+            <transmit level="4">400</transmit>
+        </active>
+    </modem>
+    <item name="modem.controller.voltage">4000</item>
+    <array name="gps.signalqualitybased">
+        <value>200</value>
+        <value>300</value>
+    </array>
+    <item name="gps.voltage">4000</item>
+</device>
