@@ -116,6 +116,11 @@ PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore_V2.xml
 
 # Partitions
+PRODUCT_PACKAGES += \
+    vendor_bt_firmware_mountpoint \
+    vendor_dsp_mountpoint \
+    vendor_firmware_mnt_mountpoint
+
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Shipping API level
