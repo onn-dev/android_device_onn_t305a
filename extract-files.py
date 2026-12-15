@@ -4,6 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.fixups_blob import (
+    blob_fixup,
+    blob_fixups_user_type,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -13,9 +17,18 @@ namespace_imports = [
     'hardware/qcom-caf/sm8250-5.15',
 ]
 
+blob_fixups: blob_fixups_user_type = {
+    (
+        'vendor/bin/hw/android.hardware.security.keymint-service-qti',
+        'vendor/lib64/libqtikeymint.so',
+    ): blob_fixup()
+        .add_needed('android.hardware.security.rkp-V2-ndk.so'),
+}  # fmt: skip
+
 module = ExtractUtilsModule(
     't305a',
     'onn',
+    blob_fixups=blob_fixups,
     namespace_imports=namespace_imports,
 )
 
