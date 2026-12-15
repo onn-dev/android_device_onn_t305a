@@ -78,6 +78,9 @@ PRODUCT_PACKAGES += \
     fstab.emmc \
     init.class_main.sh \
     init.crda.sh \
+    init.kernel.post_boot-bengal-iot.sh \
+    init.kernel.post_boot-bengal.sh \
+    init.kernel.post_boot.sh \
     init.mdm.sh \
     init.qcom.class_core.sh \
     init.qcom.early_boot.sh \
@@ -87,9 +90,14 @@ PRODUCT_PACKAGES += \
     init.qcom.sh \
     init.qti.dcvs.sh \
     init.qti.early_init.sh \
+    init.qti.kernel.rc \
+    init.qti.kernel.sh \
+    init.qti.write.sh \
     init.recovery.qcom.rc \
     init.target.rc \
-    ueventd.qcom.rc
+    system_dlkm_modprobe.sh \
+    ueventd.qcom.rc \
+    vendor_modprobe.sh
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init/fstab.emmc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.emmc
