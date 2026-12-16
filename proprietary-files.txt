@@ -115,6 +115,18 @@ vendor/lib64/libkeymasterutils.so
 vendor/lib64/libqcbor.so
 vendor/lib64/libqtikeymint.so
 
+# Peripheral manager
+vendor/bin/pm-proxy
+vendor/bin/pm-service
+vendor/lib64/libmdmdetect.so
+vendor/lib64/libperipheral_client.so
+
+# QMI
+vendor/lib64/libqmi_cci.so
+vendor/lib64/libqmi_common_so.so
+vendor/lib64/libqmi_csi.so
+vendor/lib64/libqmi_encdec.so
+
 # QSEECOM
 vendor/bin/qseecomd
 vendor/etc/init/qseecomd.rc
