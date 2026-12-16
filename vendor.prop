@@ -10,6 +10,9 @@ vendor.audio.safx.pbe.enabled=false
 vendor.audio.volume.headset.gain.depcal=true
 vendor.audio_hal.period_size=192
 
+# Bluetooth
+persist.vendor.qcom.bluetooth.soc=cherokee
+
 # Display
 debug.sf.enable_gl_backpressure=0
 debug.sf.enable_hwc_vds=0
