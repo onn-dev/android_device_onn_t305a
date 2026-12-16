@@ -21,7 +21,6 @@ vendor/etc/acdbdata/nn_ns_models/fai__2.2.0_0.1__3.0.0_0.0__eai_1.10.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.6.1.5_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.0__eai_1.10_enpuv1.pmd
 vendor/etc/acdbdata/nn_vad_models/fai_3.0.0_0.0_eai_1.00.pmd
 vendor/etc/audio_effects.xml
-vendor/etc/audio_policy_configuration.xml
 vendor/etc/card-defs.xml
 vendor/etc/mixer_paths_bengal_idp.xml
 vendor/etc/resourcemanager_bengal_idp.xml
