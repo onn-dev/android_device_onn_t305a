@@ -15,6 +15,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'hardware/qcom-caf/sm8250-5.15',
+    'hardware/qcom-caf/wlan',
 ]
 
 blob_fixups: blob_fixups_user_type = {
