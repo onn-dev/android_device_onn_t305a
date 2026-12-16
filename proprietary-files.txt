@@ -151,6 +151,14 @@ vendor/lib64/libStDrvInt.so
 vendor/lib64/libtime_genoff.so
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
 
+# Remote storage
+vendor/bin/rmt_storage
+vendor/bin/tftp_server
+vendor/etc/init/vendor.qti.rmt_storage_qmaa.rc
+vendor/etc/init/vendor.qti.tftp_qmaa.rc
+vendor/lib64/libqrtr.so
+vendor/lib64/libqsocket.so
+
 # Touch firmware
 vendor/firmware/focaltech_ts_fw.bin
 vendor/firmware/focaltech_ts_fw.bin:recovery/root/lib/firmware/focaltech_ts_fw.bin
