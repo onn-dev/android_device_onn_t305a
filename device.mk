@@ -179,7 +179,8 @@ PRODUCT_PACKAGES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    FrameworksResDevice
+    FrameworksResDevice \
+    WifiResDevice
 
 # Partitions
 PRODUCT_PACKAGES += \
