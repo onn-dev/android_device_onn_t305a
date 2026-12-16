@@ -115,6 +115,9 @@ vendor/lib64/libkeymasterutils.so
 vendor/lib64/libqcbor.so
 vendor/lib64/libqtikeymint.so
 
+# PD mapper
+vendor/bin/pd-mapper
+
 # Peripheral manager
 vendor/bin/pm-proxy
 vendor/bin/pm-service
