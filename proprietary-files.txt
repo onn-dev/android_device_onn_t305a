@@ -62,6 +62,18 @@ vendor/lib64/libsdmextension.so
 vendor/lib64/libsnapdragoncolor.so
 vendor/lib64/libtinyxml2_1.so
 
+# DRM
+vendor/bin/hw/android.hardware.drm-service.widevine
+vendor/etc/gpfspath_oem_config.xml
+vendor/etc/init/android.hardware.drm-service.widevine.rc
+vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml
+vendor/lib64/libcpion.so
+vendor/lib64/libminkdescriptor.so
+vendor/lib64/libminksocket_vendor.so
+vendor/lib64/liboemcrypto.so
+vendor/lib64/libtrustedapploader.so
+vendor/lib64/libwvaidl.so
+
 # DSP
 vendor/bin/dspservice
 vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc
