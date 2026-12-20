@@ -89,6 +89,10 @@ on boot
     setprop vendor.usb.qdss.inst.name "qdss_sw"
     setprop vendor.usb.controller 4e00000.dwc3
 
+# Charging control
+    chown system system /sys/devices/platform/soc/soc:tn_charger/charging_enabled
+    chmod 0660 /sys/devices/platform/soc/soc:tn_charger/charging_enabled
+
 #tp-double-tap
     chown system system /sys/devices/platform/soc/4ac0000.qcom,qupv3_0_geni_se/4a94000.spi/spi_master/spi0/spi0.0/fts_gesture_mode
     chmod 0660 /sys/devices/platform/soc/4ac0000.qcom,qupv3_0_geni_se/4a94000.spi/spi_master/spi0/spi0.0/fts_gesture_mode

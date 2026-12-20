@@ -150,7 +150,10 @@ PRODUCT_COPY_FILES += \
 
 # Health
 PRODUCT_PACKAGES += \
-    android.hardware.health-service.qti
+    android.hardware.health-service.qti \
+    vendor.lineage.health-service.default
+
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/devices/platform/soc/soc:tn_charger/charging_enabled)
 
 # HIDL
 PRODUCT_PACKAGES += \
