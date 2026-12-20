@@ -211,6 +211,7 @@ PRODUCT_PACKAGES += \
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
+    SystemUIResDevice \
     WifiResDevice
 
 # Partitions
