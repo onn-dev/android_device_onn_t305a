@@ -1,0 +1,2 @@
+# AGMIPC service
+allow hal_audio_default self:binder { call transfer };

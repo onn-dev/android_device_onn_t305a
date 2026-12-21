@@ -164,6 +164,7 @@ TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 
 # SEPolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Verified Boot
 BOARD_AVB_ENABLE := true
