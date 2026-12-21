@@ -63,6 +63,9 @@ ro.hardware.keystore_desede=true
 # Media
 debug.stagefright.c2inputsurface=-1
 
+# Perf
+ro.vendor.extension_library=libqti-perfd-client.so
+
 # USB
 sys.usb.mtp.batchcancel=1
 vendor.usb.controller=4e00000.dwc3
