@@ -218,6 +218,8 @@ PRODUCT_PACKAGES += \
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
+    Launcher3ResDevice \
+    LineageSettingsProviderResDevice \
     SettingsProviderResDevice \
     SettingsResDevice \
     SystemUIResDevice \
