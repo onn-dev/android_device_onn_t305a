@@ -359,7 +359,6 @@ vendor/lib64/libsecureui_svcsock.so
 vendor/lib64/libspl.so
 vendor/lib64/libssd.so
 vendor/lib64/libStDrvInt.so
-vendor/lib64/libtime_genoff.so
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
 
 # Remote storage
@@ -441,6 +440,12 @@ vendor/bin/thermal-engine-v2
 vendor/etc/init/init_thermal-engine-v2.rc
 vendor/etc/thermal-engine.conf
 vendor/lib64/libthermalclient.so
+
+# Time services
+vendor/app/TimeService/TimeService.apk
+vendor/bin/time_daemon
+vendor/etc/init/init.time_daemon.rc
+vendor/lib64/libtime_genoff.so
 
 # Touch firmware
 vendor/firmware/focaltech_ts_fw.bin
